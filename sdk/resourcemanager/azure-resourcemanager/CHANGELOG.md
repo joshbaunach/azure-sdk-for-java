@@ -4,6 +4,16 @@
 
 ### Features Added
 
+### azure-resourcemanager-containerregistry
+
+#### Features Added
+
+- Added support for archive and pipeline management scenarios, including archive versions, export pipelines, import pipelines, and pipeline runs.
+
+#### Dependency Updates
+
+- Updated `api-version` to `2026-01-01-preview`.
+
 ### Breaking Changes
 
 ### Bugs Fixed
